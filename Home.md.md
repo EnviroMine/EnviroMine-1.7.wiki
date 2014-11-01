@@ -1,0 +1,1 @@
+#[Please use the main wiki](http://github.com/Funwayguy/EnviroMine/wiki)
