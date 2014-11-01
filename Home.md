@@ -1,1 +1,1 @@
-Welcome to the EnviroMine-1.7 wiki!
+#[Please use the main wiki](http://github.com/Funwayguy/EnviroMine/wiki)
