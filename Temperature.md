@@ -28,8 +28,9 @@ The temperature meter is not difficult to read and once you know how it works it
 # Notable Things:
 
 * A Fire Resistance Potion will negate any temperatures above 37C for the duration of the effect making it an almost necessary item for nether travel.
-* Fire protection can lower the influence of based on the amount of pieces of armor have the enchantment and the level of effect they have. A full set of max Fire Protection will have an almost similar effect as a Fire Proof Potion.
-* Due to the high temperatures in the nether it is a good idea to bring a camel pack, plenty of cold water and possibly some form of fire protection for long trips.
+* Fire protection can lower the influence of based on the amount of pieces of armor have the enchantment and the level of effect they have. A full set of max Fire Protection will have an almost similar effect as a Potion of Fire Resistance.
+* Due to the high temperatures in the nether it is a good idea to bring a camel pack, plenty of cold water, and possibly some form of fire protection for long trips.
+* In cold environments, it's a good idea to carry a bucket of lava in your hotbar.
 * Water is usually 10C colder than the biome around it.
 * Dry biomes like deserts can get very cold, almost freezing, at night.
 * The temperature system was calibrated on plains biomes making them have the perfect temperature to live in.
