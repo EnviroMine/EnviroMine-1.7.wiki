@@ -1,3 +1,5 @@
+![TimbuckTato sweating](https://web.archive.org/web/20160124031449im_/https://camo.githubusercontent.com/99c0ef0954a5552fd69e81c67b0ed2319660c67d/687474703a2f2f696d616765736861636b2e636f6d2f612f696d6735392f363730372f6f65696a2e706e67)
+
 Temperature can be a very dangerous hazard in some biomes and can become lethal in severe cases if not properly regulated. Temperature is calculated based on the biome the player is in, the time of day, direct sunlight, weather, depth/height, items/blocks in the player's hotbar and the surrounding blocks & entities in a 5 block radius of the player. This makes predicting a particular location's temperature fairly difficult but not impossible with experience.
 
 # Thresholds & Effects:
