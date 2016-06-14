@@ -1,6 +1,6 @@
 ![Water Bottles](https://web.archive.org/web/20160129013537im_/https://camo.githubusercontent.com/48981514409e65e1228c5c8d91061120cea3fae0/687474703a2f2f696d616765736861636b2e636f6d2f612f696d6732302f363032392f6e396a6b2e706e67)
 
-Water, one of the most important bodily resources to manage and if you are not careful where you top up it can be one of the quickest ways to die in your new world. Drinking water is as simple as right clicking water with an empty hand or drinking from a glass bottle but be very careful that the water you choose to consume is clean. There are 4 types of water found in the Minecraft world:
+Water is one of the most important bodily resources to manage and if you are not careful where you top up it can be one of the quickest ways to die in your new world. Drinking water is as simple as right clicking water with an empty hand or drinking from a glass bottle but be very careful that the water you choose to consume is clean. There are 4 types of water found in the Minecraft world:
 
 **Cold:** Found in biomes with low temperature or crafted with a snowball and a clean bottle of water. Useful for cooling you down after a hot day but don't over do it and give yourself the chills.
 
