@@ -1,1 +1,1 @@
-TODO
+EnviroMine used to require authentication by modpack authors to include it in a modpack, but this requirement has been removed.
