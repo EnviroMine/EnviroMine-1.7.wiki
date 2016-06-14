@@ -34,52 +34,52 @@ Move to sidebar:
 <p><strong>Gases</strong></p>
 
 <ul>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/Methane-Gas">Methane</a></li>
+<li><a href="Methane-Gas">Methane</a></li>
 <li>Carbon Monoxide</li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/Carbon-Dioxide-Gas">Carbon Dioxide</a></li>
+<li><a href="Carbon-Dioxide-Gas">Carbon Dioxide</a></li>
 <li>Sulpher Dioxide</li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/Hydrogen-Sulfide-Gas">Hydrogen Sulfide</a></li>
+<li><a href="Hydrogen-Sulfide-Gas">Hydrogen Sulfide</a></li>
 <li>NUKE</li>
 </ul>
 
 <p><strong>Configuration</strong></p>
 
 <ul>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/EnviroMine-Menu-Settings">In-game Menu</a></li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/General-Configuration">General Configs</a></li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/Custom-Configs">Custom Configs</a></li>
+<li><a href="EnviroMine-Menu-Settings">In-game Menu</a></li>
+<li><a href="General-Configuration">General Configs</a></li>
+<li><a href="Custom-Configs">Custom Configs</a></li>
 </ul>
 
 <p><strong>More</strong></p>
 
 <ul>
 <li><a href="/web/20160124031449/http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1293048-enviromine-a-little-bit-of-realism-1-1-63-new">Forum Page</a></li>
-<li><a href="/web/20160124031449/http://webchat.esper.net/?nick=usr....&amp;channels=enviromine&amp;prompt=1">IRC</a></li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/Downloads">Download</a></li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/FAQ">FAQ</a></li>
-<li><a href="/web/20160124031449/https://github.com/Funwayguy/EnviroMine/wiki/Upcoming-Features">Upcoming Features</a></li>
+<li><a href="http://webchat.esper.net/?nick=usr....&amp;channels=enviromine&amp;prompt=1">IRC</a></li>
+<li><a href="Downloads">Download</a></li>
+<li><a href="FAQ">FAQ</a></li>
+<li><a href="Upcoming-Features">Upcoming Features</a></li>
 </ul>
 
 <p><strong>Twitter Links</strong></p>
 
 <ul>
-<li><a href="/web/20160124031449/https://twitter.com/EnviroMine">Official Account</a></li>
-<li><a href="/web/20160124031449/https://twitter.com/Funwayguy">Funwayguy</a></li>
-<li><a href="/web/20160124031449/https://twitter.com/TimbuckTato">TimbuckTato</a></li>
-<li><a href="/web/20160124031449/https://twitter.com/thislooksfun1">thislooksfun</a></li>
-<li><a href="/web/20160124031449/https://twitter.com/KennywdLmt">Gen Deathrow</a></li>
+<li><a href="https://twitter.com/EnviroMine">Official Account</a></li>
+<li><a href="https://twitter.com/Funwayguy">Funwayguy</a></li>
+<li><a href="https://twitter.com/TimbuckTato">TimbuckTato</a></li>
+<li><a href="https://twitter.com/thislooksfun1">thislooksfun</a></li>
+<li><a href="https://twitter.com/KennywdLmt">Gen Deathrow</a></li>
 </ul>
 
 <p><strong>Twitch</strong></p>
 
 <ul>
-<li><a href="/web/20160124031449/https://twitch.tv/thislooksfun1">thislooksfun</a></li>
-<li><a href="/web/20160124031449/http://www.twitch.tv/funwayguy">Funwayguy</a></li>
+<li><a href="https://twitch.tv/thislooksfun1">thislooksfun</a></li>
+<li><a href="http://www.twitch.tv/funwayguy">Funwayguy</a></li>
 </ul>
 
 <p><strong>Donations</strong></p>
 
 <ul>
-<li><a href="/web/20160124031449/http://www.patreon.com/Funwayguy">Funwayguy Patreon</a></li>
-<li><a href="/web/20160124031449/http://www.patreon.com/GenDeathrow">Gen Deathrow Patreon</a></li>
+<li><a href="http://www.patreon.com/Funwayguy">Funwayguy Patreon</a></li>
+<li><a href="http://www.patreon.com/GenDeathrow">Gen Deathrow Patreon</a></li>
 </ul>
