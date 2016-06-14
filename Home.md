@@ -1,6 +1,6 @@
 TODO: Write a new home page
 
-TODO move the following to a sidebar:
+TODO: move the following to a sidebar:
 
 <p><strong>Overview</strong></p>
 
