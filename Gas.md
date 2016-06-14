@@ -16,6 +16,6 @@ All invisible gases are heavier than air.
 
 Wearing a [respirator](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Respirator) will make you immune to poisonous and suffocating gases, and keeps your oxygen level at 99-100% while it is worn. You will need to change the air filters occasionally, though. To do this, simply put the respirator in a crafting window (the 2x2 one in your inventory is fine) with an air filter.
 
-Carrying a Davy lamp in your hotbar (or placing it) will determine what kind of gas is around it.
+Carrying a [Davy lamp](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Davy-Lamp) in your hotbar (or placing it) will determine what kind of gas is around it.
 * If the flame goes out, it is suffocating (so put on a respirator). If the flame goes out, you will need to relight the Davy lamp by placing it in a crafting grid (the 2x2 one in your inventory is fine) with a torch or a flint and steel (but don't relight it in the same place, or it'll go out again).
 * If the flame increases in size and turns blue, it is explosive (so don't place torches or lava or start any fires).
