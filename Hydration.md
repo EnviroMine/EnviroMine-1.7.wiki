@@ -15,6 +15,7 @@ Any unclean water bottles can normally be distilled by boiling them in a furnace
 ![ Cauldron Over Fire](https://web.archive.org/web/20160129013537im_/https://camo.githubusercontent.com/a326e11d447e784125ce70a3add98efe46fb9ba1/687474703a2f2f696d616765736861636b2e636f6d2f612f696d6733312f313531312f723038322e706e67)
 
 # The Camel Pack:
+(main article: [Camel Pack](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Camel-Pack))
 
 Now if you need a more convenient source of water while traveling and don't want to carry so many bottles then the Camel Pack is for you.
 
