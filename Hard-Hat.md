@@ -1,1 +1,1 @@
-TODO
+"a hard hat that takes the damage from falling blocks away from the wearer and onto it"
