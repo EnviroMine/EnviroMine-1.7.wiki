@@ -5,7 +5,7 @@ Move to sidebar:
 <p><strong>Overview</strong></p>
 
 <ul>
-<li><a href=".">Home</a></li>
+<li><a href="/">Home</a></li>
 <li><a href="Temperature">Temperature</a></li>
 <li><a href="Hydration">Hydration</a></li>
 <li><a href="Sanity">Sanity</a></li>
