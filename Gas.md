@@ -12,6 +12,8 @@ All invisible gases are heavier than air.
 * CH4 (methane) is explosive
 * NO2 (nitrogen dioxide) doesn't have any known effects...
 
+![This is all the info I could gather from the source code](http://i.imgur.com/nNDcoxj.png)
+
 # Tips
 
 Wearing a [respirator](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Respirator) will make you immune to poisonous and suffocating gases, and keeps your [oxygen level](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Air-Quality) at 99-100% while it is worn. You will need to change the air filters occasionally, though. To do this, simply put the respirator in a crafting window (the 2x2 one in your inventory is fine) with an air filter.
