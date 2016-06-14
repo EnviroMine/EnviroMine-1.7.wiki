@@ -19,6 +19,7 @@ Move to sidebar:
 <p><strong>Items &amp; Blocks</strong></p>
 
 <ul>
+<li><a href="Torches">Torches</a></li>
 <li><a href="Camel-Pack">Camel Pack</a></li>
 <li><a href="Respirator">Respirator</a></li>
 <li><a href="Hard-Hat">Hard Hat</a></li>
