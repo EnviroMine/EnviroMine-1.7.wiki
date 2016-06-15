@@ -26,7 +26,7 @@ TODO: move the following to a sidebar:
 <li><a href="Water-Bottles">Water Bottles</a></li>
 <li><a href="Elevator">Elevator</a></li>
 <li><a href="Davy-Lamp">Davy Lamp</a></li>
-<li>Gas</li>
+<li><a href="Gas">Gas</a></li>
 <li><a href="Food-Spoiling-(Rot)">Rot</a></li>
 <li><a href="Esky">Esky</a></li>
 <li><a href="Freezer">Freezer</a></li>
@@ -35,12 +35,12 @@ TODO: move the following to a sidebar:
 <p><strong>Gases</strong></p>
 
 <ul>
-<li><a href="Methane-Gas">Methane</a></li>
-<li>Carbon Monoxide</li>
-<li><a href="Carbon-Dioxide-Gas">Carbon Dioxide</a></li>
-<li>Sulpher Dioxide</li>
-<li><a href="Hydrogen-Sulfide-Gas">Hydrogen Sulfide</a></li>
-<li>NUKE</li>
+<li><a href="Methane">Methane</a></li>
+<li><a href="Carbon-Monoxide">Carbon Monoxide</a></li>
+<li><a href="Carbon-Dioxide">Carbon Dioxide</a></li>
+<li><a href="Sulfur-Dioxide">Sulfur Dioxide</a></li>
+<li><a href="Hydrogen-Sulfide">Hydrogen Sulfide</a></li>
+<li><a href="NUKE">NUKE</a></li>
 </ul>
 
 <p><strong>Configuration</strong></p>
