@@ -17,7 +17,6 @@ Clean air is a must when mining underground for long periods of time so if you h
 # Notable Things:
 
 * Because the nether dimension is considered one big cave, your air there will always be dropping unless you are carrying plant material.
-* Respiration enchantment will act as a wearable clean air source. Respiration III basically nullifies most air loss.
+* Wearing a [respirator](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Respirator) will keep your oxygen level at 99-100% as long as the filters are still good. Respiration enchantment will act as a wearable clean air source. Respiration III basically nullifies most air loss.
 * Air shafts directly to the surface will act as a significantly fast source of clean air in a pinch. Consider building one to a underground station you can stop by occasionally to top up.
 * Carrying air source blocks in your hot bar still works in most cases. A stack of leaves is a good portable source of air.
-* Huddling together with other players or animals can reduce the speed at which your temperature drops in cold biomes.
