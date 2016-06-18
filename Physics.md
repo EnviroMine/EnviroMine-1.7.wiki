@@ -6,7 +6,7 @@ Perhaps start with info from http://hubpages.com/games-hobbies/Minecraft-Mod-Spo
 
 Stability Type | Enable Physics | Max Support Distance | Min Missing Blocks To Fall | Max Missing Blocks To Fall | Can Hang? | Hold Others Up | Examples
 --- | --- | --- | --- | --- | --- | --- | ---
-Sand-like | Yes | 0 | -1 | -1 | No | No | Sand, Gravel, Dirt (when wet)
+Sand-like | Yes | 0 | -1 | -1 | No | No | Sand, Gravel, Dirt (when wet), Snow (layer form, not block form)
 Loose | Yes | 1 | 10 | 15 | No | No | Dirt
 Average | Yes | 2 | 15 | 22 | Yes | No | Stone, Cobblestone
 Strong | Yes | 3 | 22 | 25 | Yes | No | Wood, Obsidian
