@@ -8,7 +8,7 @@ Of the eight gases in this mod, only four (50%) are visible.
 
 All invisible gases in game are heavier than air.
 * CO2 (carbon dioxide) suffocates. It can generate naturally in place of air blocks anywhere in the world (upon world generation only), although above ground it is unlikely to cause any harm with the plentiful amount of oxygen.
-* SO2 (sulfur dioxide) poisons and suffocates. It can generate naturally in place of air blocks over lava or fire (or in somewhat smaller amounts any other block) (upon world generation only) between Y=0 and Y=16 or at any height in the Nether.
+* SO2 (sulfur dioxide) poisons and suffocates. It can generate naturally in place of air blocks over lava or fire (or in somewhat smaller amounts over any other block) (upon world generation only) between Y=0 and Y=16 or at any height in the Nether.
 * CH4 (methane) has a volatility of 15, and can generate when coal ore is mined.
 * NO2 (nitrogen dioxide) is unimplemented, and doesn't have any effects.
 
@@ -21,3 +21,5 @@ Wearing a [respirator](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Respira
 Carrying a [Davy lamp](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Davy-Lamp) in your hotbar (or placing it) will determine what kind of gas is around it.
 * If the flame goes out, it is suffocating (so put on a respirator). If the flame goes out, you will need to relight the Davy lamp by placing it in a crafting grid (the 2x2 one in your inventory is fine) with a torch or a flint and steel (but don't relight it in the same place, or it'll go out again).
 * If the flame increases in size and turns blue, it is explosive (so don't place torches or lava or start any fires).
+
+In general, if below Y=16 or in the Nether, don't place torches near coal, recently-mined coal, or naturally-generated water, and don't walk in naturally-generated pockets of air, especially over naturally-generated lava or fire.
