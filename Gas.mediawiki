@@ -9,7 +9,7 @@ Of the eight gases in this mod, only four (50%) are visible.
 All invisible gases are heavier than air.
 * CO2 (carbon dioxide) suffocates.
 * SO2 (sulfur dioxide) poisons and suffocates.
-* CH4 (methane) is explosive
+* CH4 (methane) is explosive, and can generate when coal ore is mined.
 * NO2 (nitrogen dioxide) doesn't have any known effects...
 
 ![This is all the info I could gather from the source code](http://i.imgur.com/nNDcoxj.png)
