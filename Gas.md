@@ -1,16 +1,16 @@
 TODO
 
 Of the eight gases in this mod, only four (50%) are visible.
-* Black is CO (carbon monoxide), and is generated when gas fires burn out and when flammable coal catches on fire. It is poisonous, suffocative, and ligter than air. It decays into carbon dioxide (CO2) over time.
-* Orange is a gas fire and is generated when a volitile gas explodes. It sets you on fire (obviously), is lighter than air, and decays into carbon monoxide (CO) over time.
-* Yellow is H2S (hydrogen sulfide), and is poisonous and heavier than air and has a volatility of 100. It generates naturally.
-* Red is NUKE, and is heavier than air and has a volatility of 1000, making it ten times as explosive as hydrogen sulfide (H2S). It is only known to spawn when placed by a player in Creative Mode.
+* Black is CO (carbon monoxide), and can generate naturally in place of air blocks over lava or fire (upon world generation only) between Y=0 and Y=16 or at any height in the Nether, and will also generate when gas fires burn out and when flammable coal catches on fire. It is poisonous, suffocating, and lighter than air. It decays into carbon dioxide (CO2) over time.
+* Orange is a gas fire and is generated when a volatile gas explodes. It sets you on fire (obviously), is lighter than air, and decays into carbon monoxide (CO) over time.
+* Yellow is H2S (hydrogen sulfide). It is poisonous, is heavier than air, and has a volatility of 100. It can generate naturally in place of air blocks over water (upon world generation only) between Y=0 and Y=16 or at any height in the Nether.
+* Red is NUKE, and is heavier than air and has a volatility of 1000, making it ten times as explosive as hydrogen sulfide (H2S). It only spawns when placed by a player in Creative Mode.
 
-All invisible gases are heavier than air.
-* CO2 (carbon dioxide) suffocates.
-* SO2 (sulfur dioxide) poisons and suffocates.
+All invisible gases in game are heavier than air.
+* CO2 (carbon dioxide) suffocates. It can generate naturally in place of air blocks anywhere in the world (upon world generation only), although above ground it is unlikely to cause any harm with the plentiful amount of oxygen.
+* SO2 (sulfur dioxide) poisons and suffocates. It can generate naturally in place of air blocks over lava or fire (or in somewhat smaller amounts any other block) (upon world generation only) between Y=0 and Y=16 or at any height in the Nether.
 * CH4 (methane) has a volatility of 15, and can generate when coal ore is mined.
-* NO2 (nitrogen dioxide) doesn't have any known effects...
+* NO2 (nitrogen dioxide) is unimplemented, and doesn't have any effects.
 
 ![This is all the info I could gather from the source code](http://i.imgur.com/nNDcoxj.png)
 
