@@ -32,17 +32,6 @@ TODO: move the following to a sidebar:
 <li><a href="Freezer">Freezer</a></li>
 </ul>
 
-<p><strong>Gases</strong></p>
-
-<ul>
-<li><a href="Methane">Methane</a></li>
-<li><a href="Carbon-Monoxide">Carbon Monoxide</a></li>
-<li><a href="Carbon-Dioxide">Carbon Dioxide</a></li>
-<li><a href="Sulfur-Dioxide">Sulfur Dioxide</a></li>
-<li><a href="Hydrogen-Sulfide">Hydrogen Sulfide</a></li>
-<li><a href="NUKE">NUKE</a></li>
-</ul>
-
 <p><strong>Configuration</strong></p>
 
 <ul>
