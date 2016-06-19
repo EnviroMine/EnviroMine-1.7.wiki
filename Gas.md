@@ -13,7 +13,7 @@ All invisible gases in game are heavier than air.
 * NO₂ (nitrogen dioxide) is unimplemented, and doesn't have any effects.
 
 ID | Gas | Full Name | Color | Density | Suffocation | Toxicity | Volatility | Fire | Spawns | Decays Into | Air Decay | Normal Decay | Random Decay
---- |--- | --- | --- | --- | --- | --- | --- | --- | --- | --- |:---:|:---:|:---:
+--- |--- | --- | --- | --- | --- | --- | --- | --- | ------- | --- |:---:|:---:|:---:
 0 | Fire | Gas Fire | Orange | -10 |  |  |  | 10 | When a volatile gas explodes | CO | ✓ | ✓ | ✓
 ? | CO₂ | Carbon Dioxide | Invisible | 1 | 0.01 |  |  |  | Worldgen, anywhere | Air | ✓
 ? | CO | Carbon Monoxide | Dark Gray | -1 | 0.1 | 200 |  |  | Worldgen (over fire or lava (0<Y<16 in overworld, any Y level in nether)); near burning coal blocks; when gas fires burn out | CO₂ | ✓ |  | ✓
