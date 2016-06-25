@@ -23,8 +23,6 @@ ID | Gas | Full Name | Color | Density | Suffocation | Toxicity | Volatility | F
 ? | SO₂ | Sulfur Dioxide | Invisible | 3 | 0.01 | 600 |  | Worldgen (anywhere 0<Y<16 in overworld, anywhere in nether)
 7 | NUKE | Nuclear Gas | Red | 100 |  |  | 1000 |  |  | When placed by player in Creative Mode
 
-![This is all the info I could gather from the source code](http://i.imgur.com/nNDcoxj.png)
-
 # Tips
 
 Wearing a [respirator](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Respirator) will make you immune to poisonous and suffocating gases, and keeps your [oxygen level](https://github.com/EnviroMine/EnviroMine-1.7/wiki/Air-Quality) at 99-100% while it is worn. You will need to change the air filters occasionally, though. To do this, simply put the respirator in a crafting window (the 2x2 one in your inventory is fine) with an air filter.
