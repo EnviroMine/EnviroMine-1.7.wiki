@@ -1,4 +1,8 @@
-TODO
+TODO:
+* Clarify what the types of decay mean
+* IDs of gases
+
+_Wakey wakey, eggs and carbon monoxide poisoning!_
 
 Of the eight gases in this mod, only four (50%) are visible.
 * Black is CO (carbon monoxide), and can generate naturally in place of air blocks over lava or fire (upon world generation only) between Y=0 and Y=16 or at any height in the Nether, and will also generate when gas fires burn out and when flammable coal catches on fire. It is poisonous, suffocating, and lighter than air. It decays into carbon dioxide (CO₂) over time.
