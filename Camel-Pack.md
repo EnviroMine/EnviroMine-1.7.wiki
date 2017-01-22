@@ -4,4 +4,4 @@ Now if you need a more convenient source of water while traveling and don't want
 
 This piece of equipment is vital for long mining trips or exploration where temperatures are high and inventory space is precious. This little backpack can be filled in a crafting table with 4 bottles worth of water and automatically fills 1% hydration every second when worn in the chest armor slot. If you feel like sharing the filling process can be reversed to fill bottles with clean water.
 
-You can add a Camel Pack to a piece of armor by combining them in the crafting grid. You can then refill the armor's camel pack in the usual way - putting the armor in a crafting grid with up to 4 water bottles.
+You can add a Camel Pack to an armor chest piece by combining them in the crafting grid. You can then refill the armor's camel pack in the usual way - putting the armor in a crafting grid with up to 4 water bottles.
