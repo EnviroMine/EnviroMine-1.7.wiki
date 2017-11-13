@@ -24,7 +24,7 @@ ID | Gas | Full Name | Color | Density | Suffocation | Toxicity | Volatility | F
 ? | H₂S | Hydrogen Sulfide | Yellow | 1 |  | 600 | 100 |  | Worldgen (over water (0<Y<16 in overworld, any Y level in nether (usually can't spawn in nether due to lack of water)))
 4 | CH₄ | Methane | Invisible | 1 |  |  | 15 |  | When flammable coal is mined
 ? | NO₂ | Nitrogen Dioxide | Invisible | 2
-? | SO₂ | Sulfur Dioxide | Invisible | 3 | 0.01 | 600 |  | Worldgen (anywhere 0<Y<16 in overworld, anywhere in nether)
+? | SO₂ | Sulfur Dioxide | Invisible | 3 | 0.01 | 600 |  |  | Worldgen (anywhere 0<Y<16 in overworld, anywhere in nether)
 7 | NUKE | Nuclear Gas | Red | 100 |  |  | 1000 |  |  | When placed by player in Creative Mode
 
 # Tips
